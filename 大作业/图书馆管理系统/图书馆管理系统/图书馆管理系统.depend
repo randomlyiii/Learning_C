@@ -1,0 +1,313 @@
+# depslib dependency file v1.0
+1702049236 source:c:\users\刘耀华\desktop\图书馆管理系统\administrator.cpp
+	<iostream>
+	"administrator.h"
+	"administrator_control.h"
+
+1701931085 c:\users\刘耀华\desktop\图书馆管理系统\administrator.h
+	<iostream>
+
+1702904700 source:c:\users\刘耀华\desktop\图书馆管理系统\main.cpp
+	<iostream>
+	<iomanip>
+	<string>
+	<string.h>
+	"administrator.h"
+	"reader.h"
+	"Book_management.h"
+	"ad_readeracoout_control.h"
+	"borrow_or_return.h"
+	"book_searchengine.h"
+	"reader_readhistory.h"
+	"rankinglist.h"
+	"fuzzysearch.h"
+	"ad_bookcontentchange.h"
+	"book_recommend.h"
+
+1701160661 c:\users\刘耀华\desktop\图书馆管理系统\administrator_control.h
+	<iostream>
+	<fstream>
+
+1702049131 source:c:\users\刘耀华\desktop\图书馆管理系统\administrator_control.cpp
+	<iostream>
+	<fstream>
+	"administrator_control.h"
+
+1701509733 source:c:\users\刘耀华\desktop\图书馆管理系统\book_management.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	"Book_management.h"
+	"booknumber.h"
+
+1701504799 c:\users\刘耀华\desktop\图书馆管理系统\book_management.h
+	<iostream>
+	<fstream>
+	<sstream>
+
+1701086187 c:\users\刘耀华\desktop\图书馆管理系统\reader_register.h
+	<iostream>
+	<fstream>
+
+1702734735 c:\users\刘耀华\desktop\图书馆管理系统\reader.h
+	<iostream>
+	<fstream>
+
+1701086285 source:c:\users\刘耀华\desktop\图书馆管理系统\reader_register.cpp
+	<iostream>
+	<fstream>
+	"reader.h"
+
+1702734735 source:c:\users\刘耀华\desktop\图书馆管理系统\reader.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<string>
+	<string.h>
+	"reader.h"
+
+1701172969 c:\users\刘耀华\desktop\图书馆管理系统\bookinput_assist.h
+	<fstream>
+	<sstream>
+	"Book_management.h"
+
+1701272000 source:c:\users\刘耀华\desktop\图书馆管理系统\booknumber.cpp
+	<iostream>
+	<fstream>
+
+1701176943 c:\users\刘耀华\desktop\图书馆管理系统\booknumber.h
+	<iostream>
+	<fstream>
+
+1702904273 source:c:\users\刘耀华\desktop\图书馆管理系统\ad_readeracoout_control.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	"ad_readeracoout_control.h"
+	<string>
+
+1701324820 c:\users\刘耀华\desktop\图书馆管理系统\ad_readeracoout_control.h
+	<iostream>
+	<fstream>
+	<sstream>
+
+1701673742 source:c:\users\刘耀华\desktop\图书馆管理系统\borrow_or_return.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<string>
+	<string.h>
+	"Book_management.h"
+	"book_searchengine.h"
+	"borrow_or_return.h"
+
+1701592089 source:c:\users\刘耀华\desktop\图书馆管理系统\book_searchengine.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	"book_searchengine.h"
+	"Book_management.h"
+
+1701498906 c:\users\刘耀华\desktop\图书馆管理系统\book_searchengine.h
+	<iostream>
+
+1701350137 c:\users\刘耀华\desktop\图书馆管理系统\borrow_or_return.h
+	<iostream>
+
+1701417665 c:\users\刘耀华\desktop\图书馆管理系统\reader_readhistory.h
+	<iostream>
+	<fstream>
+
+1701931740 source:c:\users\刘耀华\desktop\图书馆管理系统\reader_readhistory.cpp
+	<iostream>
+	<fstream>
+	"reader_readhistory.h"
+
+1701853453 source:c:\users\刘耀华\desktop\图书馆管理系统\rankinglist.cpp
+	<iostream>
+	"rankinglist.h"
+	<string>
+	<string.h>
+	<fstream>
+
+1701492607 c:\users\刘耀华\desktop\图书馆管理系统\rankinglist.h
+	<iostream>
+
+1701508735 source:c:\users\刘耀华\desktop\图书馆管理系统\fuzzysearch.cpp
+	<iostream>
+	"fuzzysearch.h"
+	<fstream>
+	"book_searchengine.h"
+
+1701506514 c:\users\刘耀华\desktop\图书馆管理系统\fuzzysearch.h
+	<iostream>
+
+1702298823 source:c:\users\刘耀华\desktop\图书馆管理系统\ad_bookcontentchange.cpp
+	<iostream>
+	"ad_bookcontentchange.h"
+	"book_searchengine.h"
+	<fstream>
+	<string>
+	<string.h>
+
+1702134536 c:\users\刘耀华\desktop\图书馆管理系统\ad_bookcontentchange.h
+	<iostream>
+
+1701852340 source:c:\users\刘耀华\desktop\图书馆管理系统\book_recommend.cpp
+	<iostream>
+	"book_recommend.h"
+	<fstream>
+	<iomanip>
+
+1701770424 c:\users\刘耀华\desktop\图书馆管理系统\book_recommend.h
+	<iostream>
+
+1702298823 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\ad_bookcontentchange.cpp
+	<iostream>
+	"ad_bookcontentchange.h"
+	"book_searchengine.h"
+	<fstream>
+	<string>
+	<string.h>
+
+1702134536 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\ad_bookcontentchange.h
+	<iostream>
+
+1701498906 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\book_searchengine.h
+	<iostream>
+
+1702904273 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\ad_readeracoout_control.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	"ad_readeracoout_control.h"
+	<string>
+
+1701324820 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\ad_readeracoout_control.h
+	<iostream>
+	<fstream>
+	<sstream>
+
+1702049236 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\administrator.cpp
+	<iostream>
+	"administrator.h"
+	"administrator_control.h"
+
+1701931085 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\administrator.h
+	<iostream>
+
+1701160661 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\administrator_control.h
+	<iostream>
+	<fstream>
+
+1702049131 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\administrator_control.cpp
+	<iostream>
+	<fstream>
+	"administrator_control.h"
+
+1701509733 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\book_management.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	"Book_management.h"
+	"booknumber.h"
+
+1701504799 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\book_management.h
+	<iostream>
+	<fstream>
+	<sstream>
+
+1701176943 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\booknumber.h
+	<iostream>
+	<fstream>
+
+1701852340 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\book_recommend.cpp
+	<iostream>
+	"book_recommend.h"
+	<fstream>
+	<iomanip>
+
+1701770424 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\book_recommend.h
+	<iostream>
+
+1701592089 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\book_searchengine.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	"book_searchengine.h"
+	"Book_management.h"
+
+1701272000 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\booknumber.cpp
+	<iostream>
+	<fstream>
+
+1701673742 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\borrow_or_return.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<string>
+	<string.h>
+	"Book_management.h"
+	"book_searchengine.h"
+	"borrow_or_return.h"
+
+1701350137 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\borrow_or_return.h
+	<iostream>
+
+1701508735 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\fuzzysearch.cpp
+	<iostream>
+	"fuzzysearch.h"
+	<fstream>
+	"book_searchengine.h"
+
+1701506514 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\fuzzysearch.h
+	<iostream>
+
+1702904700 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\main.cpp
+	<iostream>
+	<iomanip>
+	<string>
+	<string.h>
+	"administrator.h"
+	"reader.h"
+	"Book_management.h"
+	"ad_readeracoout_control.h"
+	"borrow_or_return.h"
+	"book_searchengine.h"
+	"reader_readhistory.h"
+	"rankinglist.h"
+	"fuzzysearch.h"
+	"ad_bookcontentchange.h"
+	"book_recommend.h"
+
+1702734735 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\reader.h
+	<iostream>
+	<fstream>
+
+1701417665 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\reader_readhistory.h
+	<iostream>
+	<fstream>
+
+1701492607 e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\rankinglist.h
+	<iostream>
+
+1701853453 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\rankinglist.cpp
+	<iostream>
+	"rankinglist.h"
+	<string>
+	<string.h>
+	<fstream>
+
+1702734735 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\reader.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<string>
+	<string.h>
+	"reader.h"
+
+1701931740 source:e:\刘耀华\大作业\图书馆管理系统\图书馆管理系统\reader_readhistory.cpp
+	<iostream>
+	<fstream>
+	"reader_readhistory.h"
+

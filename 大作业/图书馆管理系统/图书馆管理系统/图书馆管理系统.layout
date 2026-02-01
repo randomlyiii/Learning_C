@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_layout_file>
+	<FileVersion major="1" minor="0" />
+	<ActiveTarget name="Debug" />
+	<File name="fuzzysearch.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="3" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="224" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="reader.h" open="0" top="0" tabpos="1" split="0" active="1" splitpos="0" zoom_1="3" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="245" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="fuzzysearch.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="7" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3360" topLine="3" />
+		</Cursor>
+		<Folding>
+			<Collapse line="6" />
+		</Folding>
+	</File>
+	<File name="Book_management.h" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="2" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="613" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="ad_readeracoout_control.cpp" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="5" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="37" topLine="0" />
+		</Cursor>
+		<Folding>
+			<Collapse line="7" />
+			<Collapse line="44" />
+			<Collapse line="65" />
+			<Collapse line="89" />
+			<Collapse line="112" />
+			<Collapse line="127" />
+		</Folding>
+	</File>
+	<File name="book_recommend.cpp" open="0" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="7" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1093" topLine="12" />
+		</Cursor>
+		<Folding>
+			<Collapse line="30" />
+			<Collapse line="53" />
+		</Folding>
+	</File>
+	<File name="book_recommend.h" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="5" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="365" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="ad_bookcontentchange.cpp" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="5" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="6462" topLine="30" />
+		</Cursor>
+		<Folding>
+			<Collapse line="23" />
+			<Collapse line="35" />
+			<Collapse line="47" />
+			<Collapse line="66" />
+			<Collapse line="83" />
+			<Collapse line="100" />
+			<Collapse line="117" />
+			<Collapse line="134" />
+			<Collapse line="151" />
+			<Collapse line="168" />
+			<Collapse line="187" />
+			<Collapse line="197" />
+			<Collapse line="213" />
+		</Folding>
+	</File>
+	<File name="reader_readhistory.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="7" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="930" topLine="0" />
+		</Cursor>
+		<Folding>
+			<Collapse line="5" />
+		</Folding>
+	</File>
+	<File name="booknumber.cpp" open="0" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="2" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="279" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="rankinglist.cpp" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="6" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1744" topLine="51" />
+		</Cursor>
+		<Folding>
+			<Collapse line="65" />
+			<Collapse line="117" />
+		</Folding>
+	</File>
+	<File name="Book_management.cpp" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="4" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="131" topLine="0" />
+		</Cursor>
+		<Folding>
+			<Collapse line="8" />
+			<Collapse line="19" />
+			<Collapse line="33" />
+			<Collapse line="69" />
+			<Collapse line="75" />
+			<Collapse line="89" />
+		</Folding>
+	</File>
+	<File name="ad_readeracoout_control.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="3" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="259" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="reader.cpp" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="3" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="148" topLine="0" />
+		</Cursor>
+		<Folding>
+			<Collapse line="8" />
+			<Collapse line="21" />
+			<Collapse line="31" />
+			<Collapse line="45" />
+			<Collapse line="57" />
+			<Collapse line="72" />
+			<Collapse line="81" />
+		</Folding>
+	</File>
+	<File name="administrator.h" open="0" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="3" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="393" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="book_searchengine.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="3" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="387" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="borrow_or_return.h" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="4" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="192" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="borrow_or_return.cpp" open="0" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="4" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4882" topLine="102" />
+		</Cursor>
+	</File>
+	<File name="book_searchengine.cpp" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="5" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3142" topLine="0" />
+		</Cursor>
+		<Folding>
+			<Collapse line="7" />
+			<Collapse line="28" />
+			<Collapse line="44" />
+			<Collapse line="66" />
+			<Collapse line="110" />
+			<Collapse line="114" />
+		</Folding>
+	</File>
+	<File name="administrator.cpp" open="0" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="4" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="180" topLine="0" />
+		</Cursor>
+		<Folding>
+			<Collapse line="5" />
+			<Collapse line="12" />
+			<Collapse line="16" />
+			<Collapse line="20" />
+			<Collapse line="24" />
+		</Folding>
+	</File>
+	<File name="administrator_control.h" open="0" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="306" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="main.cpp" open="1" top="1" tabpos="1" split="0" active="1" splitpos="0" zoom_1="8" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="27723" topLine="258" />
+		</Cursor>
+		<Folding>
+			<Collapse line="66" />
+			<Collapse line="91" />
+			<Collapse line="104" />
+			<Collapse line="111" />
+			<Collapse line="125" />
+			<Collapse line="142" />
+			<Collapse line="160" />
+			<Collapse line="188" />
+			<Collapse line="197" />
+			<Collapse line="226" />
+			<Collapse line="235" />
+			<Collapse line="245" />
+			<Collapse line="264" />
+			<Collapse line="342" />
+			<Collapse line="354" />
+			<Collapse line="385" />
+			<Collapse line="398" />
+			<Collapse line="407" />
+			<Collapse line="419" />
+			<Collapse line="449" />
+			<Collapse line="461" />
+			<Collapse line="471" />
+			<Collapse line="476" />
+			<Collapse line="488" />
+			<Collapse line="498" />
+			<Collapse line="508" />
+			<Collapse line="520" />
+			<Collapse line="532" />
+			<Collapse line="547" />
+			<Collapse line="597" />
+			<Collapse line="646" />
+			<Collapse line="673" />
+			<Collapse line="697" />
+			<Collapse line="725" />
+			<Collapse line="742" />
+			<Collapse line="761" />
+			<Collapse line="792" />
+			<Collapse line="797" />
+			<Collapse line="807" />
+		</Folding>
+	</File>
+	<File name="booknumber.h" open="0" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="160" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="administrator_control.cpp" open="0" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="4" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="283" topLine="0" />
+		</Cursor>
+		<Folding>
+			<Collapse line="5" />
+			<Collapse line="13" />
+			<Collapse line="26" />
+		</Folding>
+	</File>
+	<File name="ad_bookcontentchange.h" open="0" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="2" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="872" topLine="0" />
+		</Cursor>
+	</File>
+</CodeBlocks_layout_file>
